@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aqua Glass Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="weather-card">
+
+        <!-- Search Input -->
+        <input 
+            type="text" 
+            id="cityInput" 
+            placeholder="Search city..."
+            onkeyup="if(event.key === 'Enter') getdata()"
+        />
+
+        <!-- Main Weather Info -->
+        <img id="weatherIcon" src="" alt="">
+        <h1 class="temp">--°C</h1>
+        <h2 class="city">City Name</h2>
+        <p class="date">Today • --</p>
+
+        <!-- Extra Info -->
+        <div class="weather-extra">
+            <div class="metric">💧 Humidity: --%</div>
+            <div class="metric">🌬️ Wind: -- m/s</div>
+            <div class="metric">🌡️ Pressure: -- hPa</div>
+            <div class="metric">🔆 UV Index: --</div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    height: 100vh;
+    overflow: hidden;
+    background: linear-gradient(120deg, #69b7eb, #b3dbd3, #f4d6db);
+    background-size: 300% 300%;
+    animation: moveGradient 10s ease infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@keyframes moveGradient {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ---------- GLASS CARD ---------- */
+.weather-card {
+    width: 350px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.16);
+    border-radius: 20px;
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+    text-align: center;
+}
+
+/* ---------- INPUT ---------- */
+#cityInput {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    margin-bottom: 20px;
+    background: rgba(255,255,255,0.6);
+    color: black;
+    caret-color: black;
+}
+
+/* ---------- MAIN WEATHER ---------- */
+.temp {
+    font-size: 55px;
+    font-weight: bold;
+    color: white;
+}
+
+.city {
+    font-size: 28px;
+    color: white;
+    margin-top: 8px;
+}
+
+.date {
+    color: #e9faff;
+    margin-bottom: 15px;
+}
+
+#weatherIcon {
+    width: 90px;
+    height: 90px;
+}
+
+/* ---------- EXTRA METRICS ---------- */
+.weather-extra {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.metric {
+    background: rgba(255,255,255,0.3);
+    padding: 12px;
+    border-radius: 12px;
+    color: #00334d;
+    font-size: 14px;
+    font-weight: 500;
+}
